@@ -29,11 +29,7 @@ Aplikasi ini memungkinkan pengguna untuk membaca artikel blog secara publik, ser
 ## 👥 Data User (Seeder)
 
 Aplikasi ini menggunakan **2 jenis user**:
-
-| Role  | Email              | Password |
-|------|-------------------|----------|
-| Admin | admin@gmail.com   | password |
-| User  | user@gmail.com    | password |
+admin dan publik
 
 > Data user dibuat menggunakan **Database Seeder** (`AdminSeeder.php`)
 
